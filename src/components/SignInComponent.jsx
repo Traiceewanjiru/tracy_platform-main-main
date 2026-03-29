@@ -2,6 +2,7 @@ import axios from "axios";
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import Navbar from "./Navbar";
+import Footer from "./Footer";
 
 const SignInComponent = () => {
     let [email, updateEmail] = useState("");
@@ -88,6 +89,7 @@ const SignInComponent = () => {
                 </form>
 
             </div>
+            <Footer/>
         </div>
     );
 }

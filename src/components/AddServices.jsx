@@ -1,6 +1,7 @@
 import axios from "axios";
 import { useState } from "react";
 import Navbar from "./Navbar";
+import Footer from "./Footer";
 
 const AddServices = () => {
     let [service_name, setServiceName] = useState("")
@@ -100,7 +101,7 @@ const AddServices = () => {
 
                 </form>
             </div>
-
+            <Footer/>
         </div>
     );
 }

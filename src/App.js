@@ -9,6 +9,8 @@ import AboutUs from './components/AboutUs';
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap/dist/js/bootstrap.min.js";
 import AddServices from './components/AddServices';
+import Footer from './components/Footer';
+
 
 function App() {
   return (
@@ -28,6 +30,7 @@ function App() {
         <Route path='/addservice' element={<AddServices/>} />
         <Route path='/navbar' element={<Navbar />} />
         <Route path='/aboutus' element={<AboutUs />} />
+        <Route path='/footer' element={<Footer/>} />
       </Routes>
     </BrowserRouter>
   );

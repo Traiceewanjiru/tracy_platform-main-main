@@ -1,3 +1,4 @@
+import Footer from "./Footer";
 import Navbar from "./Navbar";
 
 const AboutUs = () => {
@@ -37,7 +38,7 @@ const AboutUs = () => {
                 <p>For personalised help and guidance feel free to call us.</p>
                 <p>Email us your journey to be shared and help others.</p>
             </div>
-
+            <Footer/>
         </div>
     );
 }
